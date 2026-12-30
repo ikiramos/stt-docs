@@ -3,23 +3,19 @@ title: "Connect your AI to SearchTheTrend"
 description: "Plug Claude or ChatGPT into your SearchTheTrend data and research winning products, ads and competitors by just asking."
 ---
 
-SearchTheTrend ships a remote **MCP server**. MCP is the open standard that Claude, ChatGPT and most AI assistants use to call external tools. Once connected, your assistant can search trending products, dissect any tracked brand's funnels, pull winning ad creatives with their copy, watch your saved lists, and even launch live brand scans, all in natural language.
+SearchTheTrend ships a remote **MCP server**. MCP is the open standard that Claude, ChatGPT and most AI assistants use to call external tools. Once connected, your assistant can search trending products, dissect any tracked brand's funnels, pull winning ad creatives with their copy, read and fill your boards, and even launch live brand scans, all in natural language.
 
-## The 30-second version
+## Connect it
 
-<Steps>
-  <Step title="Copy the connector URL">
-    ```text
-    https://www.searchthetrend.com/api/mcp
-    ```
-  </Step>
-  <Step title="Add it as a connector">
-    In **claude.ai** or **ChatGPT**: Settings → Connectors → *Add custom connector* → paste the URL.
-  </Step>
-  <Step title="Sign in">
-    Click **Connect** and log in with your SearchTheTrend account. That's it. **No API key needed.**
-  </Step>
-</Steps>
+**Claude:** open [SearchTheTrend in Claude's directory](https://claude.ai/directory/searchthetrend) and press **Connect**.
+
+**ChatGPT:** add this address, following the [ChatGPT guide](/quickstart/chatgpt).
+
+```text
+https://www.searchthetrend.com/api/mcp
+```
+
+In both, you then sign in with your SearchTheTrend account and approve. **No API key needed.**
 
 Then just ask:
 
@@ -29,7 +25,7 @@ Then just ask:
 
 | Path | For | How |
 |---|---|---|
-| **OAuth (recommended)** | claude.ai, ChatGPT, Claude Desktop | Paste the URL, click Connect, sign in. Your assistant acts as *you*: it sees your saved lists and spends your credits only after asking. |
+| **Your account (recommended)** | Claude and ChatGPT | Connect and sign in. Your assistant acts as *you*: it sees your boards, saves to them when you ask, and spends your Radar uses only after asking. |
 | **API key** | Claude Code, Cursor, gemini-cli and other developer tools | Generate an `stt_...` key in [Settings → Connect your AI](https://www.searchthetrend.com/settings/mcp) and send it as a Bearer header. |
 
 ## What your assistant can do
@@ -37,7 +33,7 @@ Then just ask:
 - **Discover** trending products by niche, country and language, as compact cards with growth, spend and longevity.
 - **Dissect competitors**: every Facebook page a brand advertises through, its funnel "door map" (product page vs advertorial vs quiz), tech stack and ad pixels.
 - **Study winning ads**: creatives, copy, per-country reach and spend history, ad-rank position over time.
-- **Watch your portfolio**: your saved products and ads, ready for scheduled check-ins.
+- **Work with your boards**: it reads your saved products, ads, stores and advertisers, and saves new ones when you ask.
 - **Scan on demand**: launch a live brand scan of any store straight from chat.
 
-Available on every paid plan. See [Limits & plans](/limits).
+Included in Pro and Team. See [Limits & plans](/limits).

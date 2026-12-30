@@ -3,23 +3,19 @@ title: "Conecta tu IA a SearchTheTrend"
 description: "Enchufa Claude o ChatGPT a tus datos de SearchTheTrend e investiga productos ganadores, anuncios y competidores simplemente preguntando."
 ---
 
-SearchTheTrend incluye un **servidor MCP** remoto. MCP es el estándar abierto que Claude, ChatGPT y la mayoría de asistentes de IA usan para llamar a herramientas externas. Una vez conectado, tu asistente puede buscar productos en tendencia, diseccionar los funnels de cualquier marca rastreada, extraer creativos ganadores con su copy, vigilar tus listas guardadas e incluso lanzar escaneos de marca en vivo, todo en lenguaje natural.
+SearchTheTrend incluye un **servidor MCP** remoto. MCP es el estándar abierto que Claude, ChatGPT y la mayoría de asistentes de IA usan para llamar a herramientas externas. Una vez conectado, tu asistente puede buscar productos en tendencia, diseccionar los funnels de cualquier marca rastreada, extraer creativos ganadores con su copy, leer y llenar tus tableros e incluso lanzar escaneos de marca en vivo, todo en lenguaje natural.
 
-## La versión de 30 segundos
+## Conéctalo
 
-<Steps>
-  <Step title="Copia la URL del conector">
-    ```text
-    https://www.searchthetrend.com/api/mcp
-    ```
-  </Step>
-  <Step title="Añádela como conector">
-    En **claude.ai** o **ChatGPT**: Ajustes → Conectores → *Añadir conector personalizado* → pega la URL.
-  </Step>
-  <Step title="Inicia sesión">
-    Pulsa **Conectar** e inicia sesión con tu cuenta de SearchTheTrend. Eso es todo. **Sin API key.**
-  </Step>
-</Steps>
+**Claude:** abre [SearchTheTrend en el directorio de Claude](https://claude.ai/directory/searchthetrend) y pulsa **Conectar**.
+
+**ChatGPT:** añade esta dirección, siguiendo la [guía de ChatGPT](/es/quickstart/chatgpt).
+
+```text
+https://www.searchthetrend.com/api/mcp
+```
+
+En los dos, luego inicias sesión con tu cuenta de SearchTheTrend y apruebas. **Sin API key.**
 
 Después, simplemente pregunta:
 
@@ -29,7 +25,7 @@ Después, simplemente pregunta:
 
 | Vía | Para | Cómo |
 |---|---|---|
-| **OAuth (recomendado)** | claude.ai, ChatGPT, Claude Desktop | Pega la URL, pulsa Conectar, inicia sesión. Tu asistente actúa como *tú*: ve tus listas guardadas y solo gasta tus créditos tras pedirte confirmación. |
+| **Tu cuenta (recomendado)** | Claude y ChatGPT | Conecta e inicia sesión. Tu asistente actúa como *tú*: ve tus tableros, guarda en ellos cuando se lo pides y solo gasta tus usos de Radar después de preguntarte. |
 | **API key** | Claude Code, Cursor, gemini-cli y otras herramientas de desarrollador | Genera una key `stt_...` en [Ajustes → Conecta tu IA](https://www.searchthetrend.com/settings/mcp) y envíala como cabecera Bearer. |
 
 ## Qué puede hacer tu asistente
@@ -37,7 +33,7 @@ Después, simplemente pregunta:
 - **Descubrir** productos en tendencia por nicho, país e idioma, en tarjetas compactas con crecimiento, inversión y longevidad.
 - **Diseccionar competidores**: cada página de Facebook desde la que anuncia una marca, su mapa de funnels (página de producto vs advertorial vs quiz), su stack técnico y sus pixels.
 - **Estudiar anuncios ganadores**: creativos, copy, alcance e inversión por país, posición en el ranking de anuncios a lo largo del tiempo.
-- **Vigilar tu cartera**: tus productos y anuncios guardados, listos para revisiones programadas.
+- **Trabajar con tus tableros**: lee tus productos, anuncios, tiendas y anunciantes guardados, y guarda otros nuevos cuando se lo pides.
 - **Escanear bajo demanda**: lanza un escaneo en vivo de cualquier tienda directamente desde el chat.
 
-Disponible en todos los planes de pago. Consulta [Límites y planes](/es/limits).
+Viene con Pro y Team. Consulta [Límites y planes](/es/limits).
