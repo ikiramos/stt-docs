@@ -1,6 +1,6 @@
 // Generates tools/reference.mdx from the LIVE MCP tools/list catalog, so the
 // docs can never drift from the server. Usage:
-//   MCP_URL=https://searchthetrend.com/api/mcp MCP_KEY=stt_... node scripts/gen-tools.mjs
+//   MCP_URL=https://www.searchthetrend.com/api/mcp MCP_KEY=stt_... node scripts/gen-tools.mjs
 //   node scripts/gen-tools.mjs --from-file path/to/captured-response.txt
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -19,7 +19,7 @@ async function loadCatalog() {
   if (fileFlag !== -1) {
     raw = readFileSync(process.argv[fileFlag + 1], "utf8");
   } else {
-    const res = await fetch(process.env.MCP_URL ?? "https://searchthetrend.com/api/mcp", {
+    const res = await fetch(process.env.MCP_URL ?? "https://www.searchthetrend.com/api/mcp", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
