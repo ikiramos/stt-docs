@@ -25,7 +25,7 @@ Opens a live-reload preview at `http://localhost:3000`.
 `tools/reference.mdx` is generated from the live MCP catalog so it never drifts:
 
 ```bash
-MCP_URL=https://searchthetrend.com/api/mcp MCP_KEY=stt_xxx node scripts/gen-tools.mjs
+MCP_URL=https://www.searchthetrend.com/api/mcp MCP_KEY=stt_xxx node scripts/gen-tools.mjs
 ```
 
 Re-run it (and commit the result) whenever a tool's name, description or parameters change.

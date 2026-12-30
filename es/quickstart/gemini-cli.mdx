@@ -5,7 +5,7 @@ description: "Añade SearchTheTrend a los ajustes de gemini-cli."
 
 <Steps>
   <Step title="Genera una key">
-    [Ajustes → Conecta tu IA](https://searchthetrend.com/settings/mcp) → **Generar key**.
+    [Ajustes → Conecta tu IA](https://www.searchthetrend.com/settings/mcp) → **Generar key**.
   </Step>
   <Step title="Edita settings.json">
     Añade en `~/.gemini/settings.json`:
@@ -13,7 +13,7 @@ description: "Añade SearchTheTrend a los ajustes de gemini-cli."
     {
       "mcpServers": {
         "searchthetrend": {
-          "httpUrl": "https://searchthetrend.com/api/mcp",
+          "httpUrl": "https://www.searchthetrend.com/api/mcp",
           "headers": {
             "Authorization": "Bearer stt_TU_KEY"
           }

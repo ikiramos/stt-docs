@@ -11,7 +11,7 @@
   "logo": {
     "light": "/logo/light.png",
     "dark": "/logo/dark.png",
-    "href": "https://searchthetrend.com"
+    "href": "https://www.searchthetrend.com"
   },
   "navigation": {
     "languages": [
@@ -73,17 +73,17 @@
   },
   "navbar": {
     "links": [
-      { "label": "Open SearchTheTrend", "href": "https://searchthetrend.com" }
+      { "label": "Open SearchTheTrend", "href": "https://www.searchthetrend.com" }
     ],
     "primary": {
       "type": "button",
       "label": "Connect now",
-      "href": "https://searchthetrend.com/settings/mcp"
+      "href": "https://www.searchthetrend.com/settings/mcp"
     }
   },
   "footer": {
     "socials": {
-      "website": "https://searchthetrend.com"
+      "website": "https://www.searchthetrend.com"
     }
   }
 }

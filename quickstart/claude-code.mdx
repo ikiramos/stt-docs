@@ -7,11 +7,11 @@ For the Claude Code CLI (and other header-based clients), authenticate with a pe
 
 <Steps>
   <Step title="Generate a key">
-    In SearchTheTrend: [Settings → Connect your AI](https://searchthetrend.com/settings/mcp) → **Generate key**. Copy the `stt_...` value, which is shown once.
+    In SearchTheTrend: [Settings → Connect your AI](https://www.searchthetrend.com/settings/mcp) → **Generate key**. Copy the `stt_...` value, which is shown once.
   </Step>
   <Step title="Add the server">
     ```bash
-    claude mcp add --transport http searchthetrend https://searchthetrend.com/api/mcp \
+    claude mcp add --transport http searchthetrend https://www.searchthetrend.com/api/mcp \
       --header "Authorization: Bearer stt_YOUR_KEY"
     ```
     Add `--scope user` to make it available in every project.

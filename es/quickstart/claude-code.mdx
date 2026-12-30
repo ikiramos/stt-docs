@@ -7,11 +7,11 @@ Para la CLI de Claude Code (y otros clientes por cabecera), autentícate con una
 
 <Steps>
   <Step title="Genera una key">
-    En SearchTheTrend: [Ajustes → Conecta tu IA](https://searchthetrend.com/settings/mcp) → **Generar key**. Copia el valor `stt_...`, que se muestra una sola vez.
+    En SearchTheTrend: [Ajustes → Conecta tu IA](https://www.searchthetrend.com/settings/mcp) → **Generar key**. Copia el valor `stt_...`, que se muestra una sola vez.
   </Step>
   <Step title="Añade el servidor">
     ```bash
-    claude mcp add --transport http searchthetrend https://searchthetrend.com/api/mcp \
+    claude mcp add --transport http searchthetrend https://www.searchthetrend.com/api/mcp \
       --header "Authorization: Bearer stt_TU_KEY"
     ```
     Añade `--scope user` para tenerlo disponible en todos tus proyectos.
