@@ -1,21 +1,16 @@
 ---
-title: "claude.ai y Claude Desktop"
-description: "Conector de un clic, sin API key."
+title: "Claude"
+description: "Con un clic desde el directorio de Claude, sin API key."
 ---
 
-Funciona en claude.ai (web) y en la app de escritorio de Claude. Requiere un plan de Claude con conectores personalizados (Pro o superior) y un **plan de pago de SearchTheTrend**.
+Funciona en Claude en la web, en el ordenador y en el móvil. Necesitas SearchTheTrend **Pro o Team**.
 
 <Steps>
-  <Step title="Abre los ajustes de conectores">
-    En Claude: **Ajustes → Conectores → Añadir conector personalizado**.
+  <Step title="Abre SearchTheTrend en el directorio de Claude">
+    Entra en [claude.ai/directory/searchthetrend](https://claude.ai/directory/searchthetrend) y añádelo desde ahí.
   </Step>
-  <Step title="Pega la URL de SearchTheTrend">
-    ```text
-    https://www.searchthetrend.com/api/mcp
-    ```
-  </Step>
-  <Step title="Conecta e inicia sesión">
-    Pulsa **Conectar**. Se abre el login de SearchTheTrend: entra con tu cuenta y aprueba. Verás la pantalla de permisos una vez, y el acceso queda recordado.
+  <Step title="Inicia sesión">
+    Entra con tu cuenta de SearchTheTrend y aprueba. Verás la pantalla de permisos una vez, y el acceso queda recordado.
   </Step>
   <Step title="Pruébalo">
     Abre un chat nuevo y pregunta:
@@ -26,6 +21,24 @@ Funciona en claude.ai (web) y en la app de escritorio de Claude. Requiere un pla
 <Tip>
 Claude carga las herramientas de SearchTheTrend que necesita según la pregunta. Si una consulta de marca no activa el conector, menciónalo explícitamente: *"usando SearchTheTrend, analiza…"*
 </Tip>
+
+## Si no puedes usar el directorio
+
+También puedes añadirlo a mano, como conector personalizado. En una cuenta Team o Enterprise de Claude lo tiene que añadir antes un propietario.
+
+<Steps>
+  <Step title="Abre tus conectores">
+    En Claude: **Conectores → Añadir → Añadir conector personalizado**.
+  </Step>
+  <Step title="Pega la dirección">
+    ```text
+    https://www.searchthetrend.com/api/mcp
+    ```
+  </Step>
+  <Step title="Inicia sesión">
+    Entra con tu cuenta de SearchTheTrend y aprueba.
+  </Step>
+</Steps>
 
 ## Tareas programadas
 

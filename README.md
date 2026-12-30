@@ -15,20 +15,24 @@ Opens a live-reload preview at `http://localhost:3000`.
 
 - `docs.json` — site config (nav, theme, logo).
 - `index.mdx` — "Connect your AI" landing.
-- `limits.mdx` — allowances, credits, giant-brand policy.
+- `limits.mdx` — plans, requests and brand scans.
 - `quickstart/*` — per-client setup (Claude, ChatGPT, Claude Code, Cursor, Gemini CLI).
 - `tools/reference.mdx` — **generated**, do not hand-edit.
 - `playbooks/index.mdx` — copy-paste prompt recipes.
 
-## Regenerating the tools reference
+## Tools reference
 
-`tools/reference.mdx` is generated from the live MCP catalog so it never drifts:
+`tools/reference.mdx` and `es/tools/reference.mdx` are written by `scripts/gen-tools.mjs`, from the list inside it. Edit the list, never the pages:
 
 ```bash
-MCP_URL=https://www.searchthetrend.com/api/mcp MCP_KEY=stt_xxx node scripts/gen-tools.mjs
+node scripts/gen-tools.mjs
 ```
 
-Re-run it (and commit the result) whenever a tool's name, description or parameters change.
+When a tool is added, renamed or removed, `--check` compares the list with the live server:
+
+```bash
+MCP_URL=https://www.searchthetrend.com/api/mcp MCP_KEY=stt_xxx node scripts/gen-tools.mjs --check
+```
 
 ## Deploy
 
