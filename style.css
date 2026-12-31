@@ -27,6 +27,7 @@ h1, h2, h3, h4, h5, h6, strong, b, th, .font-semibold, .font-bold, .sidebar-titl
 #page-title { color: var(--stt-text); letter-spacing: -.03em; line-height: 1.12; }
 .mdx-content :is(h2, h3, h4) { color: var(--stt-text); letter-spacing: -.02em; }
 .mdx-content strong, .mdx-content th { color: var(--stt-text); }
+.mdx-content a.link strong { color: inherit; }
 .mdx-content a.link { color: var(--stt-link); font-weight: 500; border-bottom: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 :is(a, button):focus-visible { outline: 2px solid var(--stt-focus) !important; outline-offset: 2px; }
 #navigation-items a:focus-visible { outline-offset: -2px !important; }
@@ -72,5 +73,5 @@ h1, h2, h3, h4, h5, h6, strong, b, th, .font-semibold, .font-bold, .sidebar-titl
 #footer a { color: var(--stt-soft); }
 #footer.advanced-footer a { max-width: none; white-space: normal; overflow: visible; }
 #footer.advanced-footer > div { padding-top: 56px; padding-bottom: 56px; }
-@media (min-width: 1024px) { #footer.advanced-footer > div { max-width: 84rem; padding-left: 0; padding-right: 0; } }
+@media (min-width: 1024px) { #footer.advanced-footer > div { max-width: 88rem; } }
 @media (max-width: 639px) { #footer.advanced-footer div[style*="grid-template-columns"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
