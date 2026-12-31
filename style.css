@@ -1,0 +1,76 @@
+/* La marca de www.searchthetrend.com sobre el tema «mint» de Mintlify: en oscuro, como la web; en claro, como la app. */
+:root {
+  --stt-text: #1f2328;
+  --stt-soft: #59636e;
+  --stt-line: rgba(209, 217, 224, .7);
+  --stt-panel: #f6f8fa;
+  --stt-bar: rgba(255, 255, 255, .82);
+  --stt-active: #e7f5ff;
+  --stt-link: #0969da;
+  --stt-focus: #1165ef;
+  --font-weight-semibold: 500;
+  --font-weight-bold: 500;
+}
+html.dark {
+  --stt-text: #f2f6fc;
+  --stt-soft: rgba(226, 236, 250, .66);
+  --stt-line: rgba(255, 255, 255, .09);
+  --stt-panel: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .018));
+  --stt-bar: rgba(10, 16, 30, .62);
+  --stt-active: rgba(139, 188, 255, .12);
+  --stt-link: #8bbcff;
+  --stt-focus: #8bbcff;
+}
+
+/* Letra: nunca más de 500 */
+h1, h2, h3, h4, h5, h6, strong, b, th, .font-semibold, .font-bold, .sidebar-title { font-weight: 500 !important; }
+#page-title { color: var(--stt-text); letter-spacing: -.03em; line-height: 1.12; }
+.mdx-content :is(h2, h3, h4) { color: var(--stt-text); letter-spacing: -.02em; }
+.mdx-content strong, .mdx-content th { color: var(--stt-text); }
+.mdx-content a.link { color: var(--stt-link); font-weight: 500; border-bottom: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+:is(a, button):focus-visible { outline: 2px solid var(--stt-focus) !important; outline-offset: 2px; }
+#navigation-items a:focus-visible { outline-offset: -2px !important; }
+
+/* Barra de arriba: en ordenador flota, como la de la web */
+.nav-logo { height: 24px !important; }
+#navbar .navbar-link a { color: var(--stt-soft); font-weight: 400; }
+#topbar-cta-button a { height: 36px; padding: 0 14px; }
+#topbar-cta-button a > span.absolute { border-radius: 8px; opacity: 1 !important; background: linear-gradient(to bottom, #3d7ff4, #1165ef); box-shadow: inset 0 1px 0 #6098f8, 0 0 0 1px #0d57d0, 0 1px 2px rgba(0, 0, 0, .05); }
+#topbar-cta-button svg { display: none; }
+#search-bar-entry { border-radius: 8px; background: transparent; box-shadow: inset 0 0 0 1px var(--stt-line); filter: none; }
+@media (min-width: 1024px) {
+  :root { --mintlify-slot-header-height: 88px; }
+  #navbar { padding: 14px 32px 0; }
+  #navbar-transition { display: none; }
+  #navbar > .max-w-8xl { max-width: 84rem; border: 1px solid var(--stt-line); border-radius: 14px; background: var(--stt-bar); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  #navbar .h-16 { height: 58px; padding: 0 11px 0 20px; }
+}
+/* Ordenador estrecho: sin «Blog», para que quepan el buscador y el botón */
+@media (min-width: 1024px) and (max-width: 1199px) { #navbar nav .navbar-link:nth-child(2) { display: none; } }
+
+/* Menú lateral */
+#navigation-items li > a { border-radius: 8px; }
+#navigation-items li[data-active="true"] > a { background: var(--stt-active); color: var(--stt-link); font-weight: 500; text-shadow: none; }
+#table-of-contents-content a { text-shadow: none; }
+
+/* Contenido: paneles con borde fino, sin barras de color a un lado */
+.mdx-content blockquote:not(.sr-only) { margin: 1.25rem 0; padding: 14px 18px; border: 1px solid var(--stt-line); border-radius: 12px; background: var(--stt-panel); color: var(--stt-text); font-weight: 400; font-style: normal; quotes: none; }
+.mdx-content blockquote:not(.sr-only) > * { margin: 0 !important; }
+.mdx-content blockquote:not(.sr-only) > * + * { margin-top: .5rem !important; }
+.mdx-content .code-block { border-color: var(--stt-line); border-radius: 12px; overflow: hidden; }
+.mdx-content .code-block-background { border-radius: 12px; }
+.mdx-content :is(thead, tr) { border-color: var(--stt-line); }
+[data-component-part="step-indicator"] { background: var(--stt-active); color: var(--stt-link); }
+[data-component-part="step-title"] { color: var(--stt-text); }
+
+.callout:is([data-callout-type="tip"], [data-callout-type="info"], [data-callout-type="note"]) { border-color: var(--stt-line); border-radius: 12px; background: var(--stt-active); }
+.callout:is([data-callout-type="tip"], [data-callout-type="info"], [data-callout-type="note"]) [data-component-part="callout-content"] { color: var(--stt-text); }
+.callout:is([data-callout-type="tip"], [data-callout-type="info"], [data-callout-type="note"]) [data-component-part="callout-icon"] svg { color: var(--stt-link); }
+
+/* Pie: las columnas de la web */
+#footer { border-color: var(--stt-line); }
+#footer a { color: var(--stt-soft); }
+#footer.advanced-footer a { max-width: none; white-space: normal; overflow: visible; }
+#footer.advanced-footer > div { padding-top: 56px; padding-bottom: 56px; }
+@media (min-width: 1024px) { #footer.advanced-footer > div { max-width: 84rem; padding-left: 0; padding-right: 0; } }
+@media (max-width: 639px) { #footer.advanced-footer div[style*="grid-template-columns"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
