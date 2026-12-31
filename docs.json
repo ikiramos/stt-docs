@@ -29,7 +29,7 @@
             },
             {
               "label": "Log in",
-              "href": "https://www.searchthetrend.com/login"
+              "href": "https://www.searchthetrend.com/login?mode=login"
             }
           ],
           "primary": {
@@ -180,7 +180,7 @@
                   "href": "https://www.searchthetrend.com/#faq"
                 },
                 {
-                  "label": "Affiliate",
+                  "label": "Affiliates",
                   "href": "https://www.searchthetrend.com/referral"
                 },
                 {
@@ -241,7 +241,7 @@
             },
             {
               "label": "Iniciar sesión",
-              "href": "https://www.searchthetrend.com/es/login"
+              "href": "https://www.searchthetrend.com/es/login?mode=login"
             }
           ],
           "primary": {
@@ -453,7 +453,7 @@
       },
       {
         "label": "Log in",
-        "href": "https://www.searchthetrend.com/login"
+        "href": "https://www.searchthetrend.com/login?mode=login"
       }
     ],
     "primary": {
@@ -604,7 +604,7 @@
             "href": "https://www.searchthetrend.com/#faq"
           },
           {
-            "label": "Affiliate",
+            "label": "Affiliates",
             "href": "https://www.searchthetrend.com/referral"
           },
           {

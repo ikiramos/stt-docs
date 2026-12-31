@@ -1,5 +1,4 @@
-/* La marca de www.searchthetrend.com sobre el tema «mint» de Mintlify. En oscuro, como la web pública; en claro, como la app.
-   Los valores salen de design-system/tokens.css y components/landing-v3 del repo de la web. */
+/* La marca de www.searchthetrend.com sobre el tema «mint» de Mintlify: en oscuro, como la web; en claro, como la app. */
 :root {
   --stt-text: #1f2328;
   --stt-soft: #59636e;
@@ -30,6 +29,7 @@ h1, h2, h3, h4, h5, h6, strong, b, th, .font-semibold, .font-bold, .sidebar-titl
 .mdx-content strong, .mdx-content th { color: var(--stt-text); }
 .mdx-content a.link { color: var(--stt-link); font-weight: 500; border-bottom: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 :is(a, button):focus-visible { outline: 2px solid var(--stt-focus) !important; outline-offset: 2px; }
+#navigation-items a:focus-visible { outline-offset: -2px !important; }
 
 /* Barra de arriba: en ordenador flota, como la de la web */
 .nav-logo { height: 24px !important; }
@@ -40,7 +40,6 @@ h1, h2, h3, h4, h5, h6, strong, b, th, .font-semibold, .font-bold, .sidebar-titl
 #search-bar-entry { border-radius: 8px; background: transparent; box-shadow: inset 0 0 0 1px var(--stt-line); filter: none; }
 @media (min-width: 1024px) {
   :root { --mintlify-slot-header-height: 88px; }
-  html { scroll-padding-top: 96px; }
   #navbar { padding: 14px 32px 0; }
   #navbar-transition { display: none; }
   #navbar > .max-w-8xl { max-width: 84rem; border: 1px solid var(--stt-line); border-radius: 14px; background: var(--stt-bar); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
