@@ -4,23 +4,204 @@
   "name": "SearchTheTrend",
   "colors": {
     "primary": "#1165ef",
-    "light": "#3B82F6",
-    "dark": "#0B4FBF"
+    "light": "#8bbcff",
+    "dark": "#1165ef"
   },
-  "favicon": "/favicon.png",
+  "favicon": "/favicon.svg",
   "logo": {
-    "light": "/logo/light.png",
-    "dark": "/logo/dark.png",
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
     "href": "https://www.searchthetrend.com"
   },
   "navigation": {
     "languages": [
       {
         "language": "en",
+        "navbar": {
+          "links": [
+            {
+              "label": "Pricing",
+              "href": "https://www.searchthetrend.com/pricing"
+            },
+            {
+              "label": "Blog",
+              "href": "https://www.searchthetrend.com/blog"
+            },
+            {
+              "label": "Log in",
+              "href": "https://www.searchthetrend.com/login"
+            }
+          ],
+          "primary": {
+            "type": "button",
+            "label": "Connect your AI",
+            "href": "https://www.searchthetrend.com/settings/mcp"
+          }
+        },
+        "footer": {
+          "socials": {
+            "discord": "https://discord.gg/searchthetrend",
+            "instagram": "https://www.instagram.com/searchthetrend",
+            "youtube": "https://www.youtube.com/@searchthetrend"
+          },
+          "links": [
+            {
+              "header": "Features",
+              "items": [
+                {
+                  "label": "Ads",
+                  "href": "https://www.searchthetrend.com/features/facebook-ad-spy"
+                },
+                {
+                  "label": "Ad spend",
+                  "href": "https://www.searchthetrend.com/features/facebook-ad-spend"
+                },
+                {
+                  "label": "Products",
+                  "href": "https://www.searchthetrend.com/features/product-research"
+                },
+                {
+                  "label": "Shops",
+                  "href": "https://www.searchthetrend.com/features/shopify-store-spy"
+                },
+                {
+                  "label": "Advertisers",
+                  "href": "https://www.searchthetrend.com/features/facebook-page-ads"
+                },
+                {
+                  "label": "Deep analysis",
+                  "href": "https://www.searchthetrend.com/features/competitor-ad-analysis"
+                },
+                {
+                  "label": "Radar",
+                  "href": "https://www.searchthetrend.com/features/competitor-ad-tracker"
+                },
+                {
+                  "label": "Assistant",
+                  "href": "https://www.searchthetrend.com/features/ai-assistant"
+                },
+                {
+                  "label": "Connect your AI (MCP)",
+                  "href": "https://www.searchthetrend.com/features/mcp-server"
+                },
+                {
+                  "label": "Chrome extension",
+                  "href": "https://www.searchthetrend.com/features/chrome-extension"
+                },
+                {
+                  "label": "Boards",
+                  "href": "https://www.searchthetrend.com/features/ad-swipe-file"
+                },
+                {
+                  "label": "Team plan",
+                  "href": "https://www.searchthetrend.com/features/team-plan"
+                }
+              ]
+            },
+            {
+              "header": "Use cases",
+              "items": [
+                {
+                  "label": "For dropshippers",
+                  "href": "https://www.searchthetrend.com/use-cases/dropshippers"
+                },
+                {
+                  "label": "For Shopify brands",
+                  "href": "https://www.searchthetrend.com/use-cases/shopify-brands"
+                },
+                {
+                  "label": "For media buyers",
+                  "href": "https://www.searchthetrend.com/use-cases/media-buyers"
+                },
+                {
+                  "label": "For creative strategists",
+                  "href": "https://www.searchthetrend.com/use-cases/creative-strategists"
+                },
+                {
+                  "label": "For agencies",
+                  "href": "https://www.searchthetrend.com/use-cases/agencies"
+                },
+                {
+                  "label": "For freelancers",
+                  "href": "https://www.searchthetrend.com/use-cases/freelancers"
+                },
+                {
+                  "label": "For UGC creators",
+                  "href": "https://www.searchthetrend.com/use-cases/ugc-creators"
+                },
+                {
+                  "label": "For copywriters",
+                  "href": "https://www.searchthetrend.com/use-cases/copywriters"
+                }
+              ]
+            },
+            {
+              "header": "Resources",
+              "items": [
+                {
+                  "label": "Alternatives",
+                  "href": "https://www.searchthetrend.com/alternatives"
+                },
+                {
+                  "label": "Facebook Ad Library",
+                  "href": "https://www.searchthetrend.com/facebook-ad-library"
+                },
+                {
+                  "label": "Glossary",
+                  "href": "https://www.searchthetrend.com/glossary"
+                },
+                {
+                  "label": "How to read the figures",
+                  "href": "https://www.searchthetrend.com/methodology"
+                },
+                {
+                  "label": "Free tools",
+                  "href": "https://www.searchthetrend.com/tools"
+                },
+                {
+                  "label": "Stores and their ads",
+                  "href": "https://www.searchthetrend.com/stores"
+                }
+              ]
+            },
+            {
+              "header": "Company",
+              "items": [
+                {
+                  "label": "Pricing",
+                  "href": "https://www.searchthetrend.com/pricing"
+                },
+                {
+                  "label": "Blog",
+                  "href": "https://www.searchthetrend.com/blog"
+                },
+                {
+                  "label": "FAQ",
+                  "href": "https://www.searchthetrend.com/#faq"
+                },
+                {
+                  "label": "Affiliate",
+                  "href": "https://www.searchthetrend.com/referral"
+                },
+                {
+                  "label": "Privacy Policy",
+                  "href": "https://www.searchthetrend.com/privacy"
+                },
+                {
+                  "label": "Terms of Service",
+                  "href": "https://www.searchthetrend.com/terms"
+                }
+              ]
+            }
+          ]
+        },
         "groups": [
           {
             "group": "Connect your AI",
-            "pages": ["index", "limits"]
+            "pages": [
+              "index",
+              "limits"
+            ]
           },
           {
             "group": "Quickstarts",
@@ -34,20 +215,205 @@
           },
           {
             "group": "Tools",
-            "pages": ["tools/reference"]
+            "pages": [
+              "tools/reference"
+            ]
           },
           {
             "group": "Playbooks",
-            "pages": ["playbooks/index"]
+            "pages": [
+              "playbooks/index"
+            ]
           }
         ]
       },
       {
         "language": "es",
+        "navbar": {
+          "links": [
+            {
+              "label": "Precios",
+              "href": "https://www.searchthetrend.com/es/pricing"
+            },
+            {
+              "label": "Blog",
+              "href": "https://www.searchthetrend.com/es/blog"
+            },
+            {
+              "label": "Iniciar sesión",
+              "href": "https://www.searchthetrend.com/es/login"
+            }
+          ],
+          "primary": {
+            "type": "button",
+            "label": "Conecta tu IA",
+            "href": "https://www.searchthetrend.com/es/settings/mcp"
+          }
+        },
+        "footer": {
+          "socials": {
+            "discord": "https://discord.gg/searchthetrend",
+            "instagram": "https://www.instagram.com/searchthetrend",
+            "youtube": "https://www.youtube.com/@searchthetrend"
+          },
+          "links": [
+            {
+              "header": "Funciones",
+              "items": [
+                {
+                  "label": "Anuncios",
+                  "href": "https://www.searchthetrend.com/es/features/facebook-ad-spy"
+                },
+                {
+                  "label": "Gasto en anuncios",
+                  "href": "https://www.searchthetrend.com/es/features/facebook-ad-spend"
+                },
+                {
+                  "label": "Productos",
+                  "href": "https://www.searchthetrend.com/es/features/product-research"
+                },
+                {
+                  "label": "Tiendas",
+                  "href": "https://www.searchthetrend.com/es/features/shopify-store-spy"
+                },
+                {
+                  "label": "Anunciantes",
+                  "href": "https://www.searchthetrend.com/es/features/facebook-page-ads"
+                },
+                {
+                  "label": "Análisis profundo",
+                  "href": "https://www.searchthetrend.com/es/features/competitor-ad-analysis"
+                },
+                {
+                  "label": "Radar",
+                  "href": "https://www.searchthetrend.com/es/features/competitor-ad-tracker"
+                },
+                {
+                  "label": "Asistente",
+                  "href": "https://www.searchthetrend.com/es/features/ai-assistant"
+                },
+                {
+                  "label": "Conecta tu IA (MCP)",
+                  "href": "https://www.searchthetrend.com/es/features/mcp-server"
+                },
+                {
+                  "label": "Extensión de Chrome",
+                  "href": "https://www.searchthetrend.com/es/features/chrome-extension"
+                },
+                {
+                  "label": "Tableros",
+                  "href": "https://www.searchthetrend.com/es/features/ad-swipe-file"
+                },
+                {
+                  "label": "Plan Team",
+                  "href": "https://www.searchthetrend.com/es/features/team-plan"
+                }
+              ]
+            },
+            {
+              "header": "Casos de uso",
+              "items": [
+                {
+                  "label": "Para dropshippers",
+                  "href": "https://www.searchthetrend.com/es/use-cases/dropshippers"
+                },
+                {
+                  "label": "Para marcas de Shopify",
+                  "href": "https://www.searchthetrend.com/es/use-cases/shopify-brands"
+                },
+                {
+                  "label": "Para media buyers",
+                  "href": "https://www.searchthetrend.com/es/use-cases/media-buyers"
+                },
+                {
+                  "label": "Para estrategas creativos",
+                  "href": "https://www.searchthetrend.com/es/use-cases/creative-strategists"
+                },
+                {
+                  "label": "Para agencias",
+                  "href": "https://www.searchthetrend.com/es/use-cases/agencies"
+                },
+                {
+                  "label": "Para freelancers",
+                  "href": "https://www.searchthetrend.com/es/use-cases/freelancers"
+                },
+                {
+                  "label": "Para creadores de UGC",
+                  "href": "https://www.searchthetrend.com/es/use-cases/ugc-creators"
+                },
+                {
+                  "label": "Para copywriters",
+                  "href": "https://www.searchthetrend.com/es/use-cases/copywriters"
+                }
+              ]
+            },
+            {
+              "header": "Recursos",
+              "items": [
+                {
+                  "label": "Alternativas",
+                  "href": "https://www.searchthetrend.com/es/alternatives"
+                },
+                {
+                  "label": "Biblioteca de anuncios de Facebook",
+                  "href": "https://www.searchthetrend.com/es/facebook-ad-library"
+                },
+                {
+                  "label": "Glosario",
+                  "href": "https://www.searchthetrend.com/es/glossary"
+                },
+                {
+                  "label": "Cómo leer las cifras",
+                  "href": "https://www.searchthetrend.com/es/methodology"
+                },
+                {
+                  "label": "Herramientas gratis",
+                  "href": "https://www.searchthetrend.com/es/tools"
+                },
+                {
+                  "label": "Tiendas y sus anuncios",
+                  "href": "https://www.searchthetrend.com/es/stores"
+                }
+              ]
+            },
+            {
+              "header": "Empresa",
+              "items": [
+                {
+                  "label": "Precios",
+                  "href": "https://www.searchthetrend.com/es/pricing"
+                },
+                {
+                  "label": "Blog",
+                  "href": "https://www.searchthetrend.com/es/blog"
+                },
+                {
+                  "label": "FAQ",
+                  "href": "https://www.searchthetrend.com/es#faq"
+                },
+                {
+                  "label": "Afiliados",
+                  "href": "https://www.searchthetrend.com/es/referral"
+                },
+                {
+                  "label": "Política de privacidad",
+                  "href": "https://www.searchthetrend.com/es/privacy"
+                },
+                {
+                  "label": "Términos de servicio",
+                  "href": "https://www.searchthetrend.com/es/terms"
+                }
+              ]
+            }
+          ]
+        },
         "groups": [
           {
             "group": "Conecta tu IA",
-            "pages": ["es/index", "es/limits"]
+            "pages": [
+              "es/index",
+              "es/limits"
+            ]
           },
           {
             "group": "Guías rápidas",
@@ -60,12 +426,16 @@
             ]
           },
           {
-            "group": "Tools",
-            "pages": ["es/tools/reference"]
+            "group": "Herramientas",
+            "pages": [
+              "es/tools/reference"
+            ]
           },
           {
-            "group": "Playbooks",
-            "pages": ["es/playbooks/index"]
+            "group": "Prompts",
+            "pages": [
+              "es/playbooks/index"
+            ]
           }
         ]
       }
@@ -73,17 +443,201 @@
   },
   "navbar": {
     "links": [
-      { "label": "Open SearchTheTrend", "href": "https://www.searchthetrend.com" }
+      {
+        "label": "Pricing",
+        "href": "https://www.searchthetrend.com/pricing"
+      },
+      {
+        "label": "Blog",
+        "href": "https://www.searchthetrend.com/blog"
+      },
+      {
+        "label": "Log in",
+        "href": "https://www.searchthetrend.com/login"
+      }
     ],
     "primary": {
       "type": "button",
-      "label": "Connect now",
+      "label": "Connect your AI",
       "href": "https://www.searchthetrend.com/settings/mcp"
     }
   },
   "footer": {
     "socials": {
-      "website": "https://www.searchthetrend.com"
+      "discord": "https://discord.gg/searchthetrend",
+      "instagram": "https://www.instagram.com/searchthetrend",
+      "youtube": "https://www.youtube.com/@searchthetrend"
+    },
+    "links": [
+      {
+        "header": "Features",
+        "items": [
+          {
+            "label": "Ads",
+            "href": "https://www.searchthetrend.com/features/facebook-ad-spy"
+          },
+          {
+            "label": "Ad spend",
+            "href": "https://www.searchthetrend.com/features/facebook-ad-spend"
+          },
+          {
+            "label": "Products",
+            "href": "https://www.searchthetrend.com/features/product-research"
+          },
+          {
+            "label": "Shops",
+            "href": "https://www.searchthetrend.com/features/shopify-store-spy"
+          },
+          {
+            "label": "Advertisers",
+            "href": "https://www.searchthetrend.com/features/facebook-page-ads"
+          },
+          {
+            "label": "Deep analysis",
+            "href": "https://www.searchthetrend.com/features/competitor-ad-analysis"
+          },
+          {
+            "label": "Radar",
+            "href": "https://www.searchthetrend.com/features/competitor-ad-tracker"
+          },
+          {
+            "label": "Assistant",
+            "href": "https://www.searchthetrend.com/features/ai-assistant"
+          },
+          {
+            "label": "Connect your AI (MCP)",
+            "href": "https://www.searchthetrend.com/features/mcp-server"
+          },
+          {
+            "label": "Chrome extension",
+            "href": "https://www.searchthetrend.com/features/chrome-extension"
+          },
+          {
+            "label": "Boards",
+            "href": "https://www.searchthetrend.com/features/ad-swipe-file"
+          },
+          {
+            "label": "Team plan",
+            "href": "https://www.searchthetrend.com/features/team-plan"
+          }
+        ]
+      },
+      {
+        "header": "Use cases",
+        "items": [
+          {
+            "label": "For dropshippers",
+            "href": "https://www.searchthetrend.com/use-cases/dropshippers"
+          },
+          {
+            "label": "For Shopify brands",
+            "href": "https://www.searchthetrend.com/use-cases/shopify-brands"
+          },
+          {
+            "label": "For media buyers",
+            "href": "https://www.searchthetrend.com/use-cases/media-buyers"
+          },
+          {
+            "label": "For creative strategists",
+            "href": "https://www.searchthetrend.com/use-cases/creative-strategists"
+          },
+          {
+            "label": "For agencies",
+            "href": "https://www.searchthetrend.com/use-cases/agencies"
+          },
+          {
+            "label": "For freelancers",
+            "href": "https://www.searchthetrend.com/use-cases/freelancers"
+          },
+          {
+            "label": "For UGC creators",
+            "href": "https://www.searchthetrend.com/use-cases/ugc-creators"
+          },
+          {
+            "label": "For copywriters",
+            "href": "https://www.searchthetrend.com/use-cases/copywriters"
+          }
+        ]
+      },
+      {
+        "header": "Resources",
+        "items": [
+          {
+            "label": "Alternatives",
+            "href": "https://www.searchthetrend.com/alternatives"
+          },
+          {
+            "label": "Facebook Ad Library",
+            "href": "https://www.searchthetrend.com/facebook-ad-library"
+          },
+          {
+            "label": "Glossary",
+            "href": "https://www.searchthetrend.com/glossary"
+          },
+          {
+            "label": "How to read the figures",
+            "href": "https://www.searchthetrend.com/methodology"
+          },
+          {
+            "label": "Free tools",
+            "href": "https://www.searchthetrend.com/tools"
+          },
+          {
+            "label": "Stores and their ads",
+            "href": "https://www.searchthetrend.com/stores"
+          }
+        ]
+      },
+      {
+        "header": "Company",
+        "items": [
+          {
+            "label": "Pricing",
+            "href": "https://www.searchthetrend.com/pricing"
+          },
+          {
+            "label": "Blog",
+            "href": "https://www.searchthetrend.com/blog"
+          },
+          {
+            "label": "FAQ",
+            "href": "https://www.searchthetrend.com/#faq"
+          },
+          {
+            "label": "Affiliate",
+            "href": "https://www.searchthetrend.com/referral"
+          },
+          {
+            "label": "Privacy Policy",
+            "href": "https://www.searchthetrend.com/privacy"
+          },
+          {
+            "label": "Terms of Service",
+            "href": "https://www.searchthetrend.com/terms"
+          }
+        ]
+      }
+    ]
+  },
+  "background": {
+    "color": {
+      "light": "#ffffff",
+      "dark": "#05080f"
     }
+  },
+  "seo": {
+    "metatags": {
+      "og:image": "https://www.searchthetrend.com/og-image-v4-en.jpg",
+      "twitter:image": "https://www.searchthetrend.com/og-image-v4-en.jpg"
+    },
+    "paths": [
+      {
+        "path": "es",
+        "metatags": {
+          "og:image": "https://www.searchthetrend.com/og-image-v4-es.jpg",
+          "twitter:image": "https://www.searchthetrend.com/og-image-v4-es.jpg"
+        }
+      }
+    ]
   }
 }

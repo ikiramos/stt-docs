@@ -13,7 +13,8 @@ Opens a live-reload preview at `http://localhost:3000`.
 
 ## Structure
 
-- `docs.json` — site config (nav, theme, logo).
+- `docs.json` — site config (nav, theme, logo). The top bar and the footer are set per language.
+- `style.css` — our brand on top of the Mintlify theme.
 - `index.mdx` — "Connect your AI" landing.
 - `limits.mdx` — plans, requests and brand scans.
 - `quickstart/*` — per-client setup (Claude, ChatGPT, Claude Code, Cursor, Gemini CLI).
